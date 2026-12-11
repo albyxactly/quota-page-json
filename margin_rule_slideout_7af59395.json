@@ -1,0 +1,1551 @@
+{
+  "type": "slideout",
+  "controlId": "7af59395-c12f-46f0-800b-18cf3c2d49fe",
+  "privileges": null,
+  "styles": {
+    "useComponentShadow": false,
+    "useGreyBackground": false,
+    "useInnerGreyBackground": false
+  },
+  "internalName": "Margin Rule Slideout",
+  "events": [
+    {
+      "name": "open",
+      "eventSelection": "BIND_EVENT",
+      "id": "7af59395-c12f-46f0-800b-18cf3c2d49fe",
+      "broadcastArgs": {
+        "validationXsql": ""
+      },
+      "handlers": [
+        "show"
+      ],
+      "handlerArgs": [
+        {}
+      ],
+      "preHandlers": [],
+      "preHandlerArgs": []
+    },
+    {
+      "name": "e_yqw_margin_open",
+      "eventSelection": "BIND_EVENT",
+      "id": "7af59395-c12f-46f0-800b-18cf3c2d49fe",
+      "broadcastArgs": {
+        "validationXsql": ""
+      },
+      "handlers": [
+        "show"
+      ],
+      "handlerArgs": [
+        {}
+      ],
+      "preHandlers": [],
+      "preHandlerArgs": []
+    },
+    {
+      "name": "close",
+      "eventSelection": "CREATE_EVENT",
+      "id": "7af59395-c12f-46f0-800b-18cf3c2d49fe",
+      "broadcastArgs": {
+        "validationXsql": ""
+      },
+      "handlers": [],
+      "handlerArgs": [],
+      "preHandlers": [],
+      "preHandlerArgs": []
+    },
+    {
+      "name": "$onPageLoad",
+      "eventSelection": "BIND_EVENT",
+      "id": "7af59395-c12f-46f0-800b-18cf3c2d49fe",
+      "handlers": [
+        "hide"
+      ],
+      "handlerArgs": [
+        {}
+      ],
+      "preHandlers": [],
+      "preHandlerArgs": []
+    }
+  ],
+  "variables": [
+    {
+      "name": "v_pg_threshold_pp",
+      "boundToField": null
+    }
+  ],
+  "modalSize": "xl",
+  "hasHeader": true,
+  "hasFooter": false,
+  "modalHeaderMessage": "Margin Rule \u00b7 PG Mix Threshold",
+  "pageSchema": {
+    "properties": {},
+    "controlSchema": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "control_2236": {
+            "type": "Custom",
+            "controlId": "bba6434e-a30f-48d1-8490-8d35deeb7d51",
+            "controlKey": "control_yqw_header",
+            "internalName": "yqw_header",
+            "privileges": null,
+            "styles": {
+              "useComponentShadow": false,
+              "useGreyBackground": false,
+              "useInnerGreyBackground": false
+            },
+            "events": [
+              {
+                "name": "$onTabOpen",
+                "eventSelection": "BIND_EVENT",
+                "id": "bba6434e-a30f-48d1-8490-8d35deeb7d51",
+                "handlers": [
+                  "refresh"
+                ],
+                "handlerArgs": [
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              },
+              {
+                "name": "$onPageLoad",
+                "eventSelection": "BIND_EVENT",
+                "id": "bba6434e-a30f-48d1-8490-8d35deeb7d51",
+                "handlers": [
+                  "refresh"
+                ],
+                "handlerArgs": [
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              },
+              {
+                "name": "e_yqw_rule_changed",
+                "eventSelection": "BIND_EVENT",
+                "id": "bba6434e-a30f-48d1-8490-8d35deeb7d51",
+                "handlers": [
+                  "refresh"
+                ],
+                "handlerArgs": [
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": [],
+                "broadcastArgs": {
+                  "validationXsql": ""
+                }
+              },
+              {
+                "name": "refresh",
+                "eventSelection": "CREATE_EVENT",
+                "broadcastArgs": {
+                  "validationXsql": ""
+                },
+                "id": "bba6434e-a30f-48d1-8490-8d35deeb7d51",
+                "handlers": [],
+                "handlerArgs": [],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              },
+              {
+                "name": "open",
+                "eventSelection": "BIND_EVENT",
+                "id": "bba6434e-a30f-48d1-8490-8d35deeb7d51",
+                "broadcastArgs": {
+                  "validationXsql": ""
+                },
+                "handlers": [
+                  "assignCurrentVariable",
+                  "refresh"
+                ],
+                "handlerArgs": [
+                  {},
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              }
+            ],
+            "datasource": {
+              "name": "q_yqw_margin_rule_config",
+              "type": "view",
+              "isReadOnly": true,
+              "schema": "$framework",
+              "seriesColors": {},
+              "customLabels": {}
+            },
+            "pagination": {
+              "currentPage": 1,
+              "totalItems": null,
+              "itemsPerPage": 200
+            },
+            "columns": [],
+            "whereClauseVariable": null,
+            "variables": [
+              {
+                "name": "v_formatted_threshold",
+                "boundToField": "formatted_threshold"
+              }
+            ],
+            "controlData": "<div style=\"font-family: 'Intel One', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; color: #0b1c2c; width: 100%; box-sizing: border-box; border-top: 4px solid #3b82f6; border-radius: 8px; word-break: normal !important; overflow-wrap: normal !important; hyphens: none !important; -webkit-hyphens: none !important; background-color: #eff6ff; background-image: linear-gradient(165deg,#E6F2FA 0%,#F4F9FC 42%,#EEF5FA 72%,#F7FBFE 100%); background-attachment: fixed; min-height: 100%;\">\n<div style=\"padding: 24px 20px 12px;\">\n<div style=\"display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; padding-bottom: 20px;\">\n<div>\n<div style=\"font-size: 34px; font-weight: Bold; letter-spacing: -0.02em; color: #161851; line-height: 1.2;\">Yahoo Margin Rule</div>\n<div style=\"font-size: 13px; color: #5a6573; margin-top: 4px;\">PG Mix Margin Rule &middot; Advertiser drill &middot; Seller impact</div>\n</div>\n<span style=\"display: inline-block; font-size: 12px; font-weight: 800; padding: 8px 14px; border-radius: 8px; background: #E6F3FB; color: #0071c5; border: 1px solid #9CC7E8;\">Threshold {{v_formatted_threshold}}</span></div>\n</div>\n</div>",
+            "layoutSize": null,
+            "intl": false,
+            "helpIconPosition": "alignLeft",
+            "helpIconTooltipPosiiton": "right",
+            "helpIconValue": null,
+            "shouldRenderHidden": false
+          },
+          "control_1802": {
+            "type": "input",
+            "controlId": "3681f019-0f31-4317-97f9-370c4320b48a",
+            "controlKey": "control_1802",
+            "title": "PG Mix Drop Threshold (pp)",
+            "internalName": "Threshold Input",
+            "events": [
+              {
+                "name": "$onTabOpen",
+                "eventSelection": "BIND_EVENT",
+                "id": "3681f019-0f31-4317-97f9-370c4320b48a",
+                "handlers": [
+                  "refresh"
+                ],
+                "handlerArgs": [
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              },
+              {
+                "name": "change",
+                "eventSelection": "BIND_EVENT",
+                "id": "3681f019-0f31-4317-97f9-370c4320b48a",
+                "handlers": [
+                  "assignCurrentVariable"
+                ],
+                "handlerArgs": [
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": [],
+                "broadcastArgs": {
+                  "validationXsql": ""
+                }
+              },
+              {
+                "name": "$onPageLoad",
+                "eventSelection": "BIND_EVENT",
+                "id": "3681f019-0f31-4317-97f9-370c4320b48a",
+                "handlers": [
+                  "refresh"
+                ],
+                "handlerArgs": [
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              },
+              {
+                "name": "e_yqw_threshold_loaded",
+                "eventSelection": "BIND_EVENT",
+                "id": "3681f019-0f31-4317-97f9-370c4320b48a",
+                "handlers": [
+                  "assignCurrentVariable"
+                ],
+                "handlerArgs": [
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": [],
+                "broadcastArgs": {
+                  "validationXsql": ""
+                }
+              },
+              {
+                "name": "e_yqw_rule_changed",
+                "eventSelection": "BIND_EVENT",
+                "id": "3681f019-0f31-4317-97f9-370c4320b48a",
+                "handlers": [
+                  "assignCurrentVariable"
+                ],
+                "handlerArgs": [
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": [],
+                "broadcastArgs": {
+                  "validationXsql": ""
+                }
+              }
+            ],
+            "variables": [
+              {
+                "name": "v_pg_threshold_pp",
+                "boundToField": null
+              }
+            ],
+            "defaultValue": "10",
+            "layoutSize": 25,
+            "privileges": null,
+            "styles": {
+              "useComponentShadow": false,
+              "useGreyBackground": false,
+              "useInnerGreyBackground": false
+            },
+            "inputType": "number",
+            "placeholder": "e.g. 10, 15, or any value"
+          },
+          "control_1901": {
+            "type": "workflowButton",
+            "controlId": "cbf7eb52-567a-4183-9b49-caff7baecb46",
+            "controlKey": "control_1901",
+            "internalName": "Apply Margin Rule",
+            "privileges": null,
+            "styles": {
+              "useComponentShadow": false,
+              "useGreyBackground": false,
+              "useInnerGreyBackground": false
+            },
+            "events": [
+              {
+                "name": "e_yqw_rule_changed",
+                "eventSelection": "CREATE_EVENT",
+                "id": "cbf7eb52-567a-4183-9b49-caff7baecb46",
+                "broadcastArgs": {
+                  "validationXsql": ""
+                },
+                "handlers": [],
+                "handlerArgs": [],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              }
+            ],
+            "controlData": "Apply Margin Rule",
+            "xSQL": "call StartXFlow(XFlowName='wf_yqw_apply_margin_rule')",
+            "workflowName": "wf_yqw_apply_margin_rule",
+            "layoutSize": 20,
+            "buttonColorType": "primary",
+            "shouldRenderHidden": false,
+            "shouldRunSync": true
+          },
+          "control_2237": {
+            "type": "workflowButton",
+            "controlId": "31dbe513-de7f-43ae-953b-36360df6849a",
+            "controlKey": "control_yqw_btn_10",
+            "internalName": "yqw_control_yqw_btn_10",
+            "privileges": null,
+            "styles": {
+              "useComponentShadow": false,
+              "useGreyBackground": false,
+              "useInnerGreyBackground": false
+            },
+            "events": [
+              {
+                "name": "e_yqw_rule_changed",
+                "eventSelection": "CREATE_EVENT",
+                "id": "31dbe513-de7f-43ae-953b-36360df6849a",
+                "broadcastArgs": {
+                  "validationXsql": ""
+                },
+                "handlers": [],
+                "handlerArgs": [],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              }
+            ],
+            "controlData": "10pp",
+            "xSQL": "call StartXFlow(XFlowName='wf_yqw_margin_10pp')",
+            "workflowName": "wf_yqw_margin_10pp",
+            "layoutSize": 8.33,
+            "buttonColorType": "secondary",
+            "shouldRenderHidden": false,
+            "shouldRunSync": true
+          },
+          "control_2238": {
+            "type": "workflowButton",
+            "controlId": "f211027f-9c54-46f4-9e3d-3ac6420539bd",
+            "controlKey": "control_yqw_btn_15",
+            "internalName": "yqw_control_yqw_btn_15",
+            "privileges": null,
+            "styles": {
+              "useComponentShadow": false,
+              "useGreyBackground": false,
+              "useInnerGreyBackground": false
+            },
+            "events": [
+              {
+                "name": "e_yqw_rule_changed",
+                "eventSelection": "CREATE_EVENT",
+                "id": "f211027f-9c54-46f4-9e3d-3ac6420539bd",
+                "broadcastArgs": {
+                  "validationXsql": ""
+                },
+                "handlers": [],
+                "handlerArgs": [],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              }
+            ],
+            "controlData": "15pp",
+            "xSQL": "call StartXFlow(XFlowName='wf_yqw_margin_15pp')",
+            "workflowName": "wf_yqw_margin_15pp",
+            "layoutSize": 8.33,
+            "buttonColorType": "secondary",
+            "shouldRenderHidden": false,
+            "shouldRunSync": true
+          },
+          "control_2239": {
+            "type": "workflowButton",
+            "controlId": "80a27d03-9c98-4c34-816a-6c28526b06e3",
+            "controlKey": "control_yqw_btn_off",
+            "internalName": "yqw_control_yqw_btn_off",
+            "privileges": null,
+            "styles": {
+              "useComponentShadow": false,
+              "useGreyBackground": false,
+              "useInnerGreyBackground": false
+            },
+            "events": [
+              {
+                "name": "e_yqw_rule_changed",
+                "eventSelection": "CREATE_EVENT",
+                "id": "80a27d03-9c98-4c34-816a-6c28526b06e3",
+                "broadcastArgs": {
+                  "validationXsql": ""
+                },
+                "handlers": [],
+                "handlerArgs": [],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              }
+            ],
+            "controlData": "Rule OFF",
+            "xSQL": "call StartXFlow(XFlowName='wf_yqw_margin_off')",
+            "workflowName": "wf_yqw_margin_off",
+            "layoutSize": 8.33,
+            "buttonColorType": "secondary",
+            "shouldRenderHidden": false,
+            "shouldRunSync": true
+          },
+          "control_2240": {
+            "type": "Custom",
+            "controlId": "c4b070fb-f1f2-469c-9f89-6aa3e9335691",
+            "controlKey": "control_yqw_kpis",
+            "internalName": "yqw_margin_kpis",
+            "privileges": null,
+            "styles": {
+              "useComponentShadow": false,
+              "useGreyBackground": false,
+              "useInnerGreyBackground": false
+            },
+            "events": [
+              {
+                "name": "$onTabOpen",
+                "eventSelection": "BIND_EVENT",
+                "id": "c4b070fb-f1f2-469c-9f89-6aa3e9335691",
+                "handlers": [
+                  "refresh"
+                ],
+                "handlerArgs": [
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              },
+              {
+                "name": "$onPageLoad",
+                "eventSelection": "BIND_EVENT",
+                "id": "c4b070fb-f1f2-469c-9f89-6aa3e9335691",
+                "handlers": [
+                  "refresh"
+                ],
+                "handlerArgs": [
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              },
+              {
+                "name": "e_yqw_rule_changed",
+                "eventSelection": "BIND_EVENT",
+                "id": "c4b070fb-f1f2-469c-9f89-6aa3e9335691",
+                "handlers": [
+                  "refresh"
+                ],
+                "handlerArgs": [
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": [],
+                "broadcastArgs": {
+                  "validationXsql": ""
+                }
+              },
+              {
+                "name": "refresh",
+                "eventSelection": "CREATE_EVENT",
+                "broadcastArgs": {
+                  "validationXsql": ""
+                },
+                "id": "c4b070fb-f1f2-469c-9f89-6aa3e9335691",
+                "handlers": [],
+                "handlerArgs": [],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              },
+              {
+                "name": "open",
+                "eventSelection": "BIND_EVENT",
+                "id": "c4b070fb-f1f2-469c-9f89-6aa3e9335691",
+                "broadcastArgs": {
+                  "validationXsql": ""
+                },
+                "handlers": [
+                  "assignCurrentVariable",
+                  "refresh"
+                ],
+                "handlerArgs": [
+                  {},
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              }
+            ],
+            "datasource": {
+              "name": "q_yqw_override_kpis",
+              "type": "view",
+              "isReadOnly": true,
+              "schema": "$framework",
+              "seriesColors": {},
+              "customLabels": {}
+            },
+            "pagination": {
+              "currentPage": 1,
+              "totalItems": null,
+              "itemsPerPage": 200
+            },
+            "columns": [],
+            "whereClauseVariable": null,
+            "variables": [
+              {
+                "name": "v_capped_count",
+                "boundToField": "capped_count"
+              },
+              {
+                "name": "v_advertiser_count",
+                "boundToField": "advertiser_count"
+              },
+              {
+                "name": "v_formatted_std_net_total",
+                "boundToField": "formatted_std_net_total"
+              },
+              {
+                "name": "v_formatted_applied_net_total",
+                "boundToField": "formatted_applied_net_total"
+              },
+              {
+                "name": "v_formatted_rule_impact",
+                "boundToField": "formatted_rule_impact"
+              }
+            ],
+            "controlData": "<div style=\"background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 16px; width: 100%; box-sizing: border-box; font-family: Poppins, Arial, sans-serif;\"><div style=\"font-size: 14px; font-weight: bold; color: #0f172a; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 2px solid #e2e8f0;\">Margin Rule Impact</div><div style=\"display: flex; gap: 15px; width: 100%; box-sizing: border-box; flex-wrap: wrap;\"><div style=\"flex: 1; min-width: 180px; background: #fff; border-radius: 8px; border: 1px solid #e2e8f0; border-top: 4px solid #f59e0b; padding: 12px;\"><div style=\"font-size: 10px; color: #64748b; font-weight: 600; text-transform: uppercase;\">Accounts Capped</div><div style=\"font-size: 18pt; font-weight: bold; color: #0f172a;\">{{v_capped_count}}</div><div style=\"font-size: 11px; color: #475569;\">of {{v_advertiser_count}}</div></div><div style=\"flex: 1; min-width: 180px; background: #fff; border-radius: 8px; border: 1px solid #e2e8f0; border-top: 4px solid #3b82f6; padding: 12px;\"><div style=\"font-size: 10px; color: #64748b; font-weight: 600; text-transform: uppercase;\">Std Net Quota</div><div style=\"font-size: 18pt; font-weight: bold; color: #0f172a;\">{{v_formatted_std_net_total}}</div></div><div style=\"flex: 1; min-width: 180px; background: #fff; border-radius: 8px; border: 1px solid #e2e8f0; border-top: 4px solid #10b981; padding: 12px;\"><div style=\"font-size: 10px; color: #64748b; font-weight: 600; text-transform: uppercase;\">Applied Net Quota</div><div style=\"font-size: 18pt; font-weight: bold; color: #0f172a;\">{{v_formatted_applied_net_total}}</div></div><div style=\"flex: 1; min-width: 180px; background: #fff; border-radius: 8px; border: 1px solid #e2e8f0; border-top: 4px solid #f43f5e; padding: 12px;\"><div style=\"font-size: 10px; color: #64748b; font-weight: 600; text-transform: uppercase;\">Rule Impact</div><div style=\"font-size: 18pt; font-weight: bold; color: #0f172a;\">{{v_formatted_rule_impact}}</div></div></div></div>",
+            "layoutSize": null,
+            "intl": false,
+            "helpIconPosition": "alignLeft",
+            "helpIconTooltipPosiiton": "right",
+            "helpIconValue": null,
+            "shouldRenderHidden": false
+          },
+          "control_2241": {
+            "type": "label",
+            "controlId": "76a585b7-77a7-4c0b-94d5-74beeed8c209",
+            "controlKey": "control_yqw_adv_label",
+            "internalName": "yqw_adv_label",
+            "privileges": null,
+            "styles": {
+              "useComponentShadow": false,
+              "useGreyBackground": false,
+              "useInnerGreyBackground": false
+            },
+            "events": [],
+            "labelText": "YQW Advertiser Margin (click a row for walkthrough) \u2014 live rule overlay",
+            "layoutSize": 100,
+            "shouldRenderHidden": false
+          },
+          "control_2242": {
+            "type": "table",
+            "controlId": "a452f679-1feb-4e7c-b208-c11aa3347663",
+            "controlKey": "control_yqw_adv_grid",
+            "internalName": "yqw_adv_grid",
+            "privileges": null,
+            "styles": {
+              "useComponentShadow": false,
+              "useGreyBackground": true,
+              "useInnerGreyBackground": false
+            },
+            "events": [
+              {
+                "name": "$onTabOpen",
+                "eventSelection": "BIND_EVENT",
+                "id": "a452f679-1feb-4e7c-b208-c11aa3347663",
+                "handlers": [
+                  "refresh"
+                ],
+                "handlerArgs": [
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              },
+              {
+                "name": "$onPageLoad",
+                "eventSelection": "BIND_EVENT",
+                "id": "a452f679-1feb-4e7c-b208-c11aa3347663",
+                "handlers": [
+                  "refresh"
+                ],
+                "handlerArgs": [
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              },
+              {
+                "name": "e_yqw_rule_changed",
+                "eventSelection": "BIND_EVENT",
+                "id": "a452f679-1feb-4e7c-b208-c11aa3347663",
+                "handlers": [
+                  "refresh"
+                ],
+                "handlerArgs": [
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": [],
+                "broadcastArgs": {
+                  "validationXsql": ""
+                }
+              },
+              {
+                "name": "e_yqw_adv_open",
+                "eventSelection": "CREATE_EVENT",
+                "id": "a452f679-1feb-4e7c-b208-c11aa3347663",
+                "broadcastArgs": {
+                  "validationXsql": ""
+                },
+                "handlers": [],
+                "handlerArgs": [],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              },
+              {
+                "name": "open",
+                "eventSelection": "CREATE_EVENT",
+                "id": "a452f679-1feb-4e7c-b208-c11aa3347663",
+                "broadcastArgs": {
+                  "validationXsql": ""
+                },
+                "handlers": [],
+                "handlerArgs": [],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              },
+              {
+                "name": "open",
+                "eventSelection": "BIND_EVENT",
+                "id": "a452f679-1feb-4e7c-b208-c11aa3347663",
+                "broadcastArgs": {
+                  "validationXsql": ""
+                },
+                "handlers": [
+                  "refresh"
+                ],
+                "handlerArgs": [
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              },
+              {
+                "name": "refresh",
+                "eventSelection": "CREATE_EVENT",
+                "broadcastArgs": {
+                  "validationXsql": ""
+                },
+                "id": "a452f679-1feb-4e7c-b208-c11aa3347663",
+                "handlers": [],
+                "handlerArgs": [],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              }
+            ],
+            "datasource": {
+              "name": "q_yqw_adv_margin_grid",
+              "type": "view",
+              "isReadOnly": true,
+              "schema": "$framework",
+              "seriesColors": {}
+            },
+            "pagination": {
+              "currentPage": 1,
+              "totalItems": null,
+              "itemsPerPage": 50
+            },
+            "columns": [
+              {
+                "field": "advertiser_id",
+                "name": "advertiser_id",
+                "headerName": "Advertiser",
+                "dataType": "string",
+                "editable": false,
+                "isPrimaryKey": false,
+                "formattingStyle": "default",
+                "sortable": true,
+                "readOnly": true,
+                "pinned": false
+              },
+              {
+                "field": "seller_id",
+                "name": "seller_id",
+                "headerName": "Seller",
+                "dataType": "string",
+                "editable": false,
+                "isPrimaryKey": false,
+                "formattingStyle": "default",
+                "sortable": true,
+                "readOnly": true,
+                "pinned": false
+              },
+              {
+                "field": "territory",
+                "name": "territory",
+                "headerName": "Territory",
+                "dataType": "string",
+                "editable": false,
+                "isPrimaryKey": false,
+                "formattingStyle": "default",
+                "sortable": true,
+                "readOnly": true,
+                "pinned": false
+              },
+              {
+                "field": "formatted_pg_drop",
+                "name": "formatted_pg_drop",
+                "headerName": "PG Drop",
+                "dataType": "string",
+                "editable": false,
+                "isPrimaryKey": false,
+                "formattingStyle": "default",
+                "sortable": true,
+                "readOnly": true,
+                "pinned": false
+              },
+              {
+                "field": "formatted_avg_margin",
+                "name": "formatted_avg_margin",
+                "headerName": "Avg Margin",
+                "dataType": "string",
+                "editable": false,
+                "isPrimaryKey": false,
+                "formattingStyle": "default",
+                "sortable": true,
+                "readOnly": true,
+                "pinned": false
+              },
+              {
+                "field": "formatted_margin_floor",
+                "name": "formatted_margin_floor",
+                "headerName": "Floor",
+                "dataType": "string",
+                "editable": false,
+                "isPrimaryKey": false,
+                "formattingStyle": "default",
+                "sortable": true,
+                "readOnly": true,
+                "pinned": false
+              },
+              {
+                "field": "formatted_std_net_quota",
+                "name": "formatted_std_net_quota",
+                "headerName": "Std Net",
+                "dataType": "string",
+                "editable": false,
+                "isPrimaryKey": false,
+                "formattingStyle": "default",
+                "sortable": true,
+                "readOnly": true,
+                "pinned": false
+              },
+              {
+                "field": "formatted_applied_net_quota",
+                "name": "formatted_applied_net_quota",
+                "headerName": "Applied Net",
+                "dataType": "string",
+                "editable": false,
+                "isPrimaryKey": false,
+                "formattingStyle": "default",
+                "sortable": true,
+                "readOnly": true,
+                "pinned": false
+              },
+              {
+                "field": "override_status",
+                "name": "override_status",
+                "headerName": "Status",
+                "dataType": "string",
+                "editable": false,
+                "isPrimaryKey": false,
+                "formattingStyle": "default",
+                "sortable": true,
+                "readOnly": true,
+                "pinned": false
+              }
+            ],
+            "whereClauseVariable": null,
+            "variables": [
+              {
+                "name": "v_advertiser_id",
+                "boundToField": "advertiser_id"
+              },
+              {
+                "name": "v_seller_id",
+                "boundToField": "seller_id"
+              }
+            ],
+            "table": "grid",
+            "layoutSize": 100,
+            "title": "Advertiser Quota Build",
+            "maxHeight": null,
+            "shouldRenderHidden": false,
+            "showRowCount": true,
+            "rowAlternatingColorsEnabled": true
+          },
+          "control_2243": {
+            "type": "label",
+            "controlId": "888857d0-f9e7-4e07-85ff-d91be5254101",
+            "controlKey": "control_yqw_seller_label",
+            "internalName": "yqw_seller_label",
+            "privileges": null,
+            "styles": {
+              "useComponentShadow": false,
+              "useGreyBackground": false,
+              "useInnerGreyBackground": false
+            },
+            "events": [],
+            "labelText": "Seller Impact Rollup (50/50 on ADV-003 / ADV-010)",
+            "layoutSize": 100,
+            "shouldRenderHidden": false
+          },
+          "control_2244": {
+            "type": "table",
+            "controlId": "2abada53-e439-43a7-867a-670a95619869",
+            "controlKey": "control_yqw_seller_grid",
+            "internalName": "yqw_seller_grid",
+            "privileges": null,
+            "styles": {
+              "useComponentShadow": false,
+              "useGreyBackground": true,
+              "useInnerGreyBackground": false
+            },
+            "events": [
+              {
+                "name": "$onTabOpen",
+                "eventSelection": "BIND_EVENT",
+                "id": "2abada53-e439-43a7-867a-670a95619869",
+                "handlers": [
+                  "refresh"
+                ],
+                "handlerArgs": [
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              },
+              {
+                "name": "$onPageLoad",
+                "eventSelection": "BIND_EVENT",
+                "id": "2abada53-e439-43a7-867a-670a95619869",
+                "handlers": [
+                  "refresh"
+                ],
+                "handlerArgs": [
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              },
+              {
+                "name": "e_yqw_rule_changed",
+                "eventSelection": "BIND_EVENT",
+                "id": "2abada53-e439-43a7-867a-670a95619869",
+                "handlers": [
+                  "refresh"
+                ],
+                "handlerArgs": [
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": [],
+                "broadcastArgs": {
+                  "validationXsql": ""
+                }
+              },
+              {
+                "name": "refresh",
+                "eventSelection": "CREATE_EVENT",
+                "broadcastArgs": {
+                  "validationXsql": ""
+                },
+                "id": "2abada53-e439-43a7-867a-670a95619869",
+                "handlers": [],
+                "handlerArgs": [],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              },
+              {
+                "name": "open",
+                "eventSelection": "BIND_EVENT",
+                "id": "2abada53-e439-43a7-867a-670a95619869",
+                "broadcastArgs": {
+                  "validationXsql": ""
+                },
+                "handlers": [
+                  "refresh"
+                ],
+                "handlerArgs": [
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              }
+            ],
+            "datasource": {
+              "name": "q_yqw_seller_impact",
+              "type": "view",
+              "isReadOnly": true,
+              "schema": "$framework",
+              "seriesColors": {}
+            },
+            "pagination": {
+              "currentPage": 1,
+              "totalItems": null,
+              "itemsPerPage": 50
+            },
+            "columns": [
+              {
+                "field": "seller_id",
+                "name": "seller_id",
+                "headerName": "Seller",
+                "dataType": "string",
+                "editable": false,
+                "isPrimaryKey": false,
+                "formattingStyle": "default",
+                "sortable": true,
+                "readOnly": true,
+                "pinned": false
+              },
+              {
+                "field": "manager_id",
+                "name": "manager_id",
+                "headerName": "Manager",
+                "dataType": "string",
+                "editable": false,
+                "isPrimaryKey": false,
+                "formattingStyle": "default",
+                "sortable": true,
+                "readOnly": true,
+                "pinned": false
+              },
+              {
+                "field": "territory",
+                "name": "territory",
+                "headerName": "Territory",
+                "dataType": "string",
+                "editable": false,
+                "isPrimaryKey": false,
+                "formattingStyle": "default",
+                "sortable": true,
+                "readOnly": true,
+                "pinned": false
+              },
+              {
+                "field": "advertiser_count",
+                "name": "advertiser_count",
+                "headerName": "# Adv",
+                "dataType": "string",
+                "editable": false,
+                "isPrimaryKey": false,
+                "formattingStyle": "default",
+                "sortable": true,
+                "readOnly": true,
+                "pinned": false
+              },
+              {
+                "field": "capped_accounts",
+                "name": "capped_accounts",
+                "headerName": "Capped",
+                "dataType": "string",
+                "editable": false,
+                "isPrimaryKey": false,
+                "formattingStyle": "default",
+                "sortable": true,
+                "readOnly": true,
+                "pinned": false
+              },
+              {
+                "field": "formatted_std_net_quota",
+                "name": "formatted_std_net_quota",
+                "headerName": "Std Net Quota",
+                "dataType": "string",
+                "editable": false,
+                "isPrimaryKey": false,
+                "formattingStyle": "default",
+                "sortable": true,
+                "readOnly": true,
+                "pinned": false
+              },
+              {
+                "field": "formatted_applied_net_quota",
+                "name": "formatted_applied_net_quota",
+                "headerName": "Applied Net Quota",
+                "dataType": "string",
+                "editable": false,
+                "isPrimaryKey": false,
+                "formattingStyle": "default",
+                "sortable": true,
+                "readOnly": true,
+                "pinned": false
+              },
+              {
+                "field": "formatted_rule_delta",
+                "name": "formatted_rule_delta",
+                "headerName": "Rule Delta",
+                "dataType": "string",
+                "editable": false,
+                "isPrimaryKey": false,
+                "formattingStyle": "default",
+                "sortable": true,
+                "readOnly": true,
+                "pinned": false
+              }
+            ],
+            "whereClauseVariable": null,
+            "variables": [
+              {
+                "name": "v_seller_id",
+                "boundToField": "seller_id"
+              }
+            ],
+            "table": "grid",
+            "layoutSize": 100,
+            "title": "Seller Impact",
+            "maxHeight": null,
+            "shouldRenderHidden": false,
+            "rowAlternatingColorsEnabled": true,
+            "showRowCount": true
+          },
+          "control_2245": {
+            "type": "slideout",
+            "controlId": "544b4912-bc64-444a-8388-c3f8a98cc984",
+            "controlKey": "control_yqw_slideout",
+            "internalName": "yqw_adv_slideout",
+            "privileges": null,
+            "styles": {
+              "useComponentShadow": false,
+              "useGreyBackground": false,
+              "useInnerGreyBackground": false
+            },
+            "events": [
+              {
+                "name": "open",
+                "eventSelection": "BIND_EVENT",
+                "id": "544b4912-bc64-444a-8388-c3f8a98cc984",
+                "broadcastArgs": {
+                  "validationXsql": ""
+                },
+                "handlers": [
+                  "assignCurrentVariable",
+                  "show"
+                ],
+                "handlerArgs": [
+                  {},
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              },
+              {
+                "name": "e_yqw_adv_open",
+                "eventSelection": "BIND_EVENT",
+                "id": "544b4912-bc64-444a-8388-c3f8a98cc984",
+                "broadcastArgs": {
+                  "validationXsql": ""
+                },
+                "handlers": [
+                  "assignCurrentVariable",
+                  "show"
+                ],
+                "handlerArgs": [
+                  {},
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              },
+              {
+                "name": "$onTabOpen",
+                "eventSelection": "BIND_EVENT",
+                "id": "544b4912-bc64-444a-8388-c3f8a98cc984",
+                "handlers": [
+                  "hide"
+                ],
+                "handlerArgs": [
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              },
+              {
+                "name": "$onPageLoad",
+                "eventSelection": "BIND_EVENT",
+                "id": "544b4912-bc64-444a-8388-c3f8a98cc984",
+                "handlers": [
+                  "hide"
+                ],
+                "handlerArgs": [
+                  {}
+                ],
+                "preHandlers": [],
+                "preHandlerArgs": []
+              }
+            ],
+            "variables": [
+              {
+                "name": "v_advertiser_id",
+                "boundToField": "advertiser_id"
+              }
+            ],
+            "modalSize": "xl",
+            "hasHeader": true,
+            "hasFooter": false,
+            "modalHeaderMessage": "Advertiser Margin Walkthrough",
+            "innerCanvasMappings": {
+              "pageSchema": "appElements"
+            },
+            "pageSchema": {
+              "properties": {},
+              "controlSchema": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "control_2246": {
+                      "type": "Custom",
+                      "controlId": "f82b00e8-31f5-4cd2-bcde-808802f96921",
+                      "controlKey": "control_sl_detail",
+                      "internalName": "yqw_sl_detail",
+                      "privileges": null,
+                      "styles": {
+                        "useComponentShadow": false,
+                        "useGreyBackground": false,
+                        "useInnerGreyBackground": false
+                      },
+                      "events": [
+                        {
+                          "name": "open",
+                          "eventSelection": "BIND_EVENT",
+                          "id": "f82b00e8-31f5-4cd2-bcde-808802f96921",
+                          "broadcastArgs": {
+                            "validationXsql": ""
+                          },
+                          "handlers": [
+                            "assignCurrentVariable",
+                            "refresh"
+                          ],
+                          "handlerArgs": [
+                            {},
+                            {}
+                          ],
+                          "preHandlers": [],
+                          "preHandlerArgs": []
+                        },
+                        {
+                          "name": "$onModalOpen",
+                          "eventSelection": "BIND_EVENT",
+                          "id": "f82b00e8-31f5-4cd2-bcde-808802f96921",
+                          "handlers": [
+                            "refresh"
+                          ],
+                          "handlerArgs": [
+                            {}
+                          ],
+                          "preHandlers": [],
+                          "preHandlerArgs": []
+                        },
+                        {
+                          "name": "e_yqw_adv_open",
+                          "eventSelection": "BIND_EVENT",
+                          "id": "f82b00e8-31f5-4cd2-bcde-808802f96921",
+                          "broadcastArgs": {
+                            "validationXsql": ""
+                          },
+                          "handlers": [
+                            "assignCurrentVariable",
+                            "refresh"
+                          ],
+                          "handlerArgs": [
+                            {},
+                            {}
+                          ],
+                          "preHandlers": [],
+                          "preHandlerArgs": []
+                        },
+                        {
+                          "name": "e_yqw_rule_changed",
+                          "eventSelection": "BIND_EVENT",
+                          "id": "f82b00e8-31f5-4cd2-bcde-808802f96921",
+                          "broadcastArgs": {
+                            "validationXsql": ""
+                          },
+                          "handlers": [
+                            "refresh"
+                          ],
+                          "handlerArgs": [
+                            {}
+                          ],
+                          "preHandlers": [],
+                          "preHandlerArgs": []
+                        }
+                      ],
+                      "datasource": {
+                        "name": "q_yqw_adv_detail",
+                        "type": "view",
+                        "isReadOnly": true,
+                        "schema": "$framework",
+                        "seriesColors": {},
+                        "customLabels": {}
+                      },
+                      "pagination": {
+                        "currentPage": 1,
+                        "totalItems": null,
+                        "itemsPerPage": 200
+                      },
+                      "columns": [],
+                      "whereClauseVariable": null,
+                      "variables": [
+                        {
+                          "name": "v_advertiser_id",
+                          "boundToField": "advertiser_id"
+                        },
+                        {
+                          "name": "v_seller_id",
+                          "boundToField": "seller_id"
+                        },
+                        {
+                          "name": "v_territory",
+                          "boundToField": "territory"
+                        },
+                        {
+                          "name": "v_override_status",
+                          "boundToField": "override_status"
+                        },
+                        {
+                          "name": "v_q4_source",
+                          "boundToField": "q4_source"
+                        },
+                        {
+                          "name": "v_threshold_pp",
+                          "boundToField": "threshold_pp"
+                        },
+                        {
+                          "name": "v_formatted_pg_mix_2025",
+                          "boundToField": "formatted_pg_mix_2025"
+                        },
+                        {
+                          "name": "v_formatted_pg_mix_2026",
+                          "boundToField": "formatted_pg_mix_2026"
+                        },
+                        {
+                          "name": "v_formatted_pg_drop",
+                          "boundToField": "formatted_pg_drop"
+                        },
+                        {
+                          "name": "v_formatted_avg_margin",
+                          "boundToField": "formatted_avg_margin"
+                        },
+                        {
+                          "name": "v_formatted_margin_floor",
+                          "boundToField": "formatted_margin_floor"
+                        },
+                        {
+                          "name": "v_formatted_applied_margin",
+                          "boundToField": "formatted_applied_margin"
+                        },
+                        {
+                          "name": "v_formatted_std_net_quota",
+                          "boundToField": "formatted_std_net_quota"
+                        },
+                        {
+                          "name": "v_formatted_applied_net_quota",
+                          "boundToField": "formatted_applied_net_quota"
+                        },
+                        {
+                          "name": "v_formatted_rule_delta",
+                          "boundToField": "formatted_rule_delta"
+                        },
+                        {
+                          "name": "v_formatted_gross_basis",
+                          "boundToField": "formatted_gross_basis"
+                        }
+                      ],
+                      "controlData": "<div style=\"font-family: Poppins, Arial, sans-serif; width: 100%; box-sizing: border-box;\"><div style=\"font-size: 20px; font-weight: bold; color: #161851; margin-bottom: 4px;\">{{v_advertiser_id}} \u00b7 {{v_seller_id}} \u00b7 {{v_territory}}</div><div style=\"font-size: 12px; color: #5a6573; margin-bottom: 14px;\">Status: {{v_override_status}} \u00b7 Q4 source: {{v_q4_source}} \u00b7 Threshold: {{v_threshold_pp}}pp</div><div style=\"display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 14px;\"><div style=\"flex: 1; min-width: 140px; background: #fff; border: 1px solid #e2e8f0; border-top: 4px solid #6366f1; border-radius: 8px; padding: 10px;\"><div style=\"font-size: 10px; color: #64748b; font-weight: 600; text-transform: uppercase;\">PG Mix 2025 \u2192 2026</div><div style=\"font-size: 16px; font-weight: bold; color: #0f172a;\">{{v_formatted_pg_mix_2025}} \u2192 {{v_formatted_pg_mix_2026}}</div><div style=\"font-size: 12px; color: #e11d48; margin-top: 4px;\">Drop {{v_formatted_pg_drop}}</div></div><div style=\"flex: 1; min-width: 140px; background: #fff; border: 1px solid #e2e8f0; border-top: 4px solid #f59e0b; border-radius: 8px; padding: 10px;\"><div style=\"font-size: 10px; color: #64748b; font-weight: 600; text-transform: uppercase;\">Avg \u2192 Floor \u2192 Applied</div><div style=\"font-size: 16px; font-weight: bold; color: #0f172a;\">{{v_formatted_avg_margin}} \u2192 {{v_formatted_margin_floor}}</div><div style=\"font-size: 12px; color: #475569; margin-top: 4px;\">Applied {{v_formatted_applied_margin}}</div></div><div style=\"flex: 1; min-width: 140px; background: #fff; border: 1px solid #e2e8f0; border-top: 4px solid #3b82f6; border-radius: 8px; padding: 10px;\"><div style=\"font-size: 10px; color: #64748b; font-weight: 600; text-transform: uppercase;\">Std \u2192 Applied Net</div><div style=\"font-size: 16px; font-weight: bold; color: #0f172a;\">{{v_formatted_std_net_quota}}</div><div style=\"font-size: 14px; font-weight: bold; color: #059669; margin-top: 2px;\">{{v_formatted_applied_net_quota}}</div><div style=\"font-size: 12px; color: #e11d48;\">Delta {{v_formatted_rule_delta}}</div></div><div style=\"flex: 1; min-width: 140px; background: #fff; border: 1px solid #e2e8f0; border-top: 4px solid #10b981; border-radius: 8px; padding: 10px;\"><div style=\"font-size: 10px; color: #64748b; font-weight: 600; text-transform: uppercase;\">2027 Gross Basis</div><div style=\"font-size: 16px; font-weight: bold; color: #0f172a;\">{{v_formatted_gross_basis}}</div><div style=\"font-size: 12px; color: #475569; margin-top: 4px;\">SQLY \u00b7 Q4 Visibility default</div></div></div><div style=\"font-size: 12px; color: #475569;\">Walk: PG drop vs threshold \u2192 if fires, use floor margin \u2192 applied net updates. Rising PG mix never fires.</div></div>",
+                      "layoutSize": 100,
+                      "intl": false,
+                      "helpIconPosition": "alignLeft",
+                      "helpIconTooltipPosiiton": "right",
+                      "helpIconValue": null,
+                      "shouldRenderHidden": false
+                    },
+                    "control_2247": {
+                      "type": "table",
+                      "controlId": "27d118e1-457c-45cf-86bc-4a8f1e7c76e8",
+                      "controlKey": "control_sl_qtr",
+                      "internalName": "yqw_sl_quarters",
+                      "privileges": null,
+                      "styles": {
+                        "useComponentShadow": true,
+                        "useGreyBackground": false,
+                        "useInnerGreyBackground": false
+                      },
+                      "events": [
+                        {
+                          "name": "open",
+                          "eventSelection": "BIND_EVENT",
+                          "id": "27d118e1-457c-45cf-86bc-4a8f1e7c76e8",
+                          "broadcastArgs": {
+                            "validationXsql": ""
+                          },
+                          "handlers": [
+                            "assignCurrentVariable",
+                            "refresh"
+                          ],
+                          "handlerArgs": [
+                            {},
+                            {}
+                          ],
+                          "preHandlers": [],
+                          "preHandlerArgs": []
+                        },
+                        {
+                          "name": "$onModalOpen",
+                          "eventSelection": "BIND_EVENT",
+                          "id": "27d118e1-457c-45cf-86bc-4a8f1e7c76e8",
+                          "handlers": [
+                            "refresh"
+                          ],
+                          "handlerArgs": [
+                            {}
+                          ],
+                          "preHandlers": [],
+                          "preHandlerArgs": []
+                        },
+                        {
+                          "name": "e_yqw_adv_open",
+                          "eventSelection": "BIND_EVENT",
+                          "id": "27d118e1-457c-45cf-86bc-4a8f1e7c76e8",
+                          "broadcastArgs": {
+                            "validationXsql": ""
+                          },
+                          "handlers": [
+                            "assignCurrentVariable",
+                            "refresh"
+                          ],
+                          "handlerArgs": [
+                            {},
+                            {}
+                          ],
+                          "preHandlers": [],
+                          "preHandlerArgs": []
+                        },
+                        {
+                          "name": "e_yqw_rule_changed",
+                          "eventSelection": "BIND_EVENT",
+                          "id": "27d118e1-457c-45cf-86bc-4a8f1e7c76e8",
+                          "broadcastArgs": {
+                            "validationXsql": ""
+                          },
+                          "handlers": [
+                            "refresh"
+                          ],
+                          "handlerArgs": [
+                            {}
+                          ],
+                          "preHandlers": [],
+                          "preHandlerArgs": []
+                        }
+                      ],
+                      "datasource": {
+                        "name": "q_yqw_adv_quarters",
+                        "type": "view",
+                        "isReadOnly": true,
+                        "schema": "$framework",
+                        "seriesColors": {}
+                      },
+                      "pagination": {
+                        "currentPage": 1,
+                        "totalItems": null,
+                        "itemsPerPage": 50
+                      },
+                      "columns": [
+                        {
+                          "field": "fiscal_year",
+                          "name": "fiscal_year",
+                          "headerName": "Year",
+                          "dataType": "string",
+                          "editable": false,
+                          "isPrimaryKey": false,
+                          "formattingStyle": "default",
+                          "sortable": true,
+                          "readOnly": true,
+                          "pinned": false
+                        },
+                        {
+                          "field": "quarter",
+                          "name": "quarter",
+                          "headerName": "Q",
+                          "dataType": "string",
+                          "editable": false,
+                          "isPrimaryKey": false,
+                          "formattingStyle": "default",
+                          "sortable": true,
+                          "readOnly": true,
+                          "pinned": false
+                        },
+                        {
+                          "field": "source_type",
+                          "name": "source_type",
+                          "headerName": "Source",
+                          "dataType": "string",
+                          "editable": false,
+                          "isPrimaryKey": false,
+                          "formattingStyle": "default",
+                          "sortable": true,
+                          "readOnly": true,
+                          "pinned": false
+                        },
+                        {
+                          "field": "formatted_gross",
+                          "name": "formatted_gross",
+                          "headerName": "Gross",
+                          "dataType": "string",
+                          "editable": false,
+                          "isPrimaryKey": false,
+                          "formattingStyle": "default",
+                          "sortable": true,
+                          "readOnly": true,
+                          "pinned": false
+                        },
+                        {
+                          "field": "formatted_net",
+                          "name": "formatted_net",
+                          "headerName": "Net",
+                          "dataType": "string",
+                          "editable": false,
+                          "isPrimaryKey": false,
+                          "formattingStyle": "default",
+                          "sortable": true,
+                          "readOnly": true,
+                          "pinned": false
+                        },
+                        {
+                          "field": "formatted_pg_gross",
+                          "name": "formatted_pg_gross",
+                          "headerName": "PG Gross",
+                          "dataType": "string",
+                          "editable": false,
+                          "isPrimaryKey": false,
+                          "formattingStyle": "default",
+                          "sortable": true,
+                          "readOnly": true,
+                          "pinned": false
+                        },
+                        {
+                          "field": "formatted_margin",
+                          "name": "formatted_margin",
+                          "headerName": "Margin",
+                          "dataType": "string",
+                          "editable": false,
+                          "isPrimaryKey": false,
+                          "formattingStyle": "default",
+                          "sortable": true,
+                          "readOnly": true,
+                          "pinned": false
+                        },
+                        {
+                          "field": "formatted_pg_mix",
+                          "name": "formatted_pg_mix",
+                          "headerName": "PG Mix",
+                          "dataType": "string",
+                          "editable": false,
+                          "isPrimaryKey": false,
+                          "formattingStyle": "default",
+                          "sortable": true,
+                          "readOnly": true,
+                          "pinned": false
+                        },
+                        {
+                          "field": "margin_role",
+                          "name": "margin_role",
+                          "headerName": "Role",
+                          "dataType": "string",
+                          "editable": false,
+                          "isPrimaryKey": false,
+                          "formattingStyle": "default",
+                          "sortable": true,
+                          "readOnly": true,
+                          "pinned": false
+                        }
+                      ],
+                      "whereClauseVariable": null,
+                      "variables": [
+                        {
+                          "name": "v_advertiser_id",
+                          "boundToField": "advertiser_id"
+                        }
+                      ],
+                      "table": "grid",
+                      "layoutSize": 100,
+                      "title": "Quarterly History",
+                      "maxHeight": null,
+                      "shouldRenderHidden": false
+                    }
+                  }
+                }
+              }
+            },
+            "layoutSize": null,
+            "shouldRenderHidden": false,
+            "panelType": "right"
+          }
+        }
+      }
+    }
+  },
+  "footerSchema": {
+    "properties": {},
+    "controlSchema": {
+      "schema": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  },
+  "innerCanvasMappings": {
+    "pageSchema": "appElements",
+    "footerSchema": "footerElements"
+  },
+  "panelType": "right",
+  "controlKey": "control_margin_rule_slideout",
+  "shouldRenderHidden": false
+}

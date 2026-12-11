@@ -1,0 +1,77 @@
+{
+  "type": "Custom",
+  "controlId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "controlKey": "control_open_margin_rule",
+  "internalName": "Open Margin Rule",
+  "privileges": null,
+  "styles": {
+    "useComponentShadow": false,
+    "useGreyBackground": false,
+    "useInnerGreyBackground": false
+  },
+  "events": [
+    {
+      "name": "e_yqw_margin_open",
+      "eventSelection": "CREATE_EVENT",
+      "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "broadcastArgs": {
+        "validationXsql": ""
+      },
+      "handlers": [],
+      "handlerArgs": [],
+      "preHandlers": [],
+      "preHandlerArgs": []
+    },
+    {
+      "name": "open",
+      "eventSelection": "CREATE_EVENT",
+      "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "broadcastArgs": {
+        "validationXsql": ""
+      },
+      "handlers": [],
+      "handlerArgs": [],
+      "preHandlers": [],
+      "preHandlerArgs": []
+    },
+    {
+      "name": "click",
+      "eventSelection": "BIND_EVENT",
+      "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "broadcastArgs": {
+        "validationXsql": ""
+      },
+      "handlers": [
+        "e_yqw_margin_open"
+      ],
+      "handlerArgs": [
+        {}
+      ],
+      "preHandlers": [],
+      "preHandlerArgs": []
+    }
+  ],
+  "datasource": {
+    "name": null,
+    "schema": null,
+    "fields": null,
+    "type": null,
+    "isReadOnly": false,
+    "columns": null,
+    "seriesColors": {},
+    "customLabels": {}
+  },
+  "pagination": {
+    "currentPage": 1,
+    "totalItems": null,
+    "itemsPerPage": 200
+  },
+  "columns": [],
+  "whereClauseVariable": null,
+  "variables": [],
+  "controlData": "<div style=\"padding:8px 0 4px 0;\"><button type=\"button\" style=\"font-family:'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:600;color:#fff;background:#0B3A5B;border:0;padding:10px 16px;cursor:pointer;\">Open Margin Rule</button><span style=\"margin-left:10px;font-family:'Segoe UI',Roboto,sans-serif;font-size:12px;color:#64748b;\">PG-mix floor \u00b7 Apply / 10pp / 15pp / OFF</span></div>",
+  "layoutSize": 100,
+  "intl": false,
+  "shouldRenderHidden": false,
+  "title": ""
+}
